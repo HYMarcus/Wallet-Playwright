@@ -6,3 +6,4 @@ pytest-base-url==2.1.0
 pytest-html==4.2.0
 pytest-metadata==3.1.1
 pytest-playwright==0.8.0
+python-dotenv==1.2.2
