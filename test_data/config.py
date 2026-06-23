@@ -1,3 +1,8 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
 BASE_URL = "https://secure-core-vt.crm-alpha.com"
 
 LOGIN_URL = f"{BASE_URL}/login"
@@ -9,8 +14,8 @@ TRANSFER_URL = f"{BASE_URL}/transferFunds"
 HISTORY_URL = f"{BASE_URL}/wallet/history"
 
 VALID_USER = {
-    "username": "testkhoowallet001@maildrop.cc",
-    "password": "Aa123456!"
+    "username": os.environ.get("TEST_USERNAME", ""),
+    "password": os.environ.get("TEST_PASSWORD", "")
 }
 
 INVALID_USER = {
