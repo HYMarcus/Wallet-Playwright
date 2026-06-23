@@ -1,0 +1,8 @@
+auth.json
+.venv/
+__pycache__/
+reports/
+allure-results/
+.pytest_cache/
+*.pyc
+.idea/
